@@ -1111,9 +1111,9 @@
   ],
   "music generator": [
     {
-      "name": "Sonauto",
-      "website": "https://sonauto.ai",
-      "pricing": "free",
+      "name": "Treblo",
+      "website": "https://treblo.com",
+      "pricing": "freemium",
       "privacy": "neutral",
       "login_required": true,
       "best_for": ["music creation", "song generation", "lyrics to music"]

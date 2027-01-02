@@ -211,7 +211,7 @@
     {
       "name": "MiroMind AI",
       "website": "https://dr.miromind.ai",
-      "pricing": "free",
+      "pricing": "freemium",
       "privacy": "neutral",
       "login_required": false,
       "best_for": ["chat", "writing", "productivity"]

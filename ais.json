@@ -771,7 +771,7 @@
     {
       "name": "Ecosia AI Chat",
       "website": "https://www.ecosia.org/ai-chat",
-      "pricing": "free",
+      "pricing": "freemium",
       "privacy": "friendly",
       "login_required": false,
       "best_for": ["sustainable", "research", "advice"]

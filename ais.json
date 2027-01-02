@@ -139,7 +139,7 @@
     {
       "name": "Z AI",
       "website": "https://chat.z.ai",
-      "pricing": "free",
+      "pricing": "freemium",
       "privacy": "avoid",
       "login_required": false,
       "best_for": ["chat", "research", "writing"]

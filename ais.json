@@ -625,19 +625,11 @@
       "best_for": ["microsoft 365", "productivity", "business"]
     },
     {
-      "name": "Chat Jimmy",
-      "website": "https://chatjimmy.ai",
-      "pricing": "free",
-      "privacy": "neutral",
-      "login_required": false,
-      "best_for": ["chat", "entertainment", "daily"]
-    },
-    {
       "name": "StepFun",
-      "website": "https://www.stepfun.com",
+      "website": "https://studio.stepfun.ai",
       "pricing": "freemium",
       "privacy": "avoid",
-      "login_required": false,
+      "login_required": true,
       "best_for": ["multimodal", "creative", "Chinese"]
     },
     {

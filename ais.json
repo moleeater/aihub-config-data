@@ -299,7 +299,7 @@
     {
       "name": "SciSpace AI",
       "website": "https://scispace.com",
-      "pricing": "free",
+      "pricing": "freemium",
       "privacy": "avoid",
       "login_required": false,
       "best_for": ["pdf chat", "literature review", "academic"]

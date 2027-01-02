@@ -267,7 +267,7 @@
     {
       "name": "Indus",
       "website": "https://indus.sarvam.ai",
-      "pricing": "free",
+      "pricing": "freemium",
       "privacy": "neutral",
       "login_required": true,
       "best_for": ["Indian languages", "regional AI", "research"]

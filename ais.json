@@ -163,7 +163,7 @@
     {
       "name": "Consensus",
       "website": "https://consensus.app",
-      "pricing": "free",
+      "pricing": "freemium",
       "privacy": "avoid",
       "login_required": false,
       "best_for": ["academic search", "evidence synthesis", "research"]

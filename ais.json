@@ -123,7 +123,7 @@
     {
       "name": "Meta AI",
       "website": "https://www.meta.ai",
-      "pricing": "free",
+      "pricing": "freemium",
       "privacy": "avoid",
       "login_required": true,
       "best_for": ["chat", "image gen", "creative"]

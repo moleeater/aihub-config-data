@@ -387,7 +387,7 @@
     {
       "name": "Nadanada Chat",
       "website": "https://nadanada.me/chat",
-      "pricing": "free",
+      "pricing": "freemium",
       "privacy": "friendly",
       "login_required": false,
       "best_for": ["roleplay", "creative writing", "entertainment"]

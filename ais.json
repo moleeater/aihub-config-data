@@ -833,14 +833,6 @@
       "best_for": ["roleplaying", "character chat", "storytelling"]
     },
     {
-      "name": "Woozlit",
-      "website": "https://woozlit.com",
-      "pricing": "free",
-      "privacy": "neutral",
-      "login_required": true,
-      "best_for": ["general questions", "productivity", "image generation"]
-    },
-    {
       "name": "AiAiAi",
       "website": "https://app.aiaiai.chat",
       "pricing": "freemium",

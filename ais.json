@@ -1417,7 +1417,7 @@
     {
       "name": "Freebuff",
       "website": "https://freebuff.com",
-      "pricing": "free",
+      "pricing": "freemium",
       "privacy": "neutral",
       "login_required": true,
       "best_for": ["coding", "debugging", "app development"]

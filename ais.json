@@ -355,7 +355,7 @@
     {
       "name": "Usul",
       "website": "https://usul.ai",
-      "pricing": "free",
+      "pricing": "freemium",
       "privacy": "neutral",
       "login_required": false,
       "best_for": ["chat", "research", "writing"]
